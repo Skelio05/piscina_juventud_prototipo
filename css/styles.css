@@ -1,0 +1,15 @@
+html {
+  scroll-padding-top: 108px;
+}
+
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 500, 'GRAD' 0, 'opsz' 24;
+}
+
+.shadow-soft {
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.06);
+}
+
+.shadow-soft-hover {
+  box-shadow: 0 8px 24px rgba(0, 119, 182, 0.12);
+}
